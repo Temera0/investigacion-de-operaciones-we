@@ -1,0 +1,10 @@
+{
+  "name": "io-solver",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve .",
+    "build": "node -e \"const fs=require('fs');const fs2=fs.promises; const path=require('path'); const out='dist'; if(!fs.existsSync(out))fs.mkdirSync(out); ['index.html','styles.css','app.js'].forEach(f=>fs.copyFileSync(f,path.join(out,f))); console.log('Copied to dist/');\"",
+    "start": "npx --yes serve dist"
+  }
+}
