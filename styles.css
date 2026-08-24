@@ -1203,3 +1203,471 @@ body {
 .history-list::-webkit-scrollbar { width: 6px; }
 .history-list::-webkit-scrollbar-track { background: transparent; }
 .history-list::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
+
+/* =========================================================
+   RESPONSIVE — TABLET (≤ 768px)
+   ========================================================= */
+@media (max-width: 768px) {
+    .app-container {
+        padding: 1.25rem 1rem;
+    }
+
+    .header {
+        margin-bottom: 1.25rem;
+        gap: 0.75rem;
+    }
+
+    .logo {
+        gap: 0.65rem;
+    }
+
+    .logo-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 13px;
+    }
+
+    .logo-icon svg {
+        width: 26px;
+        height: 26px;
+    }
+
+    .logo h1 {
+        font-size: 1.45rem;
+    }
+
+    .subtitle {
+        font-size: 0.78rem;
+    }
+
+    .method-toggle {
+        width: 100%;
+    }
+
+    .toggle-btn {
+        flex: 1;
+        text-align: center;
+        padding: 0.6rem 0.75rem;
+        font-size: 0.82rem;
+    }
+
+    .main-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .glass-panel {
+        padding: 1rem;
+        border-radius: 16px;
+    }
+
+    .panel-header {
+        margin-bottom: 1rem;
+        gap: 0.65rem;
+    }
+
+    .panel-header h2 {
+        font-size: 1rem;
+        gap: 0.55rem;
+    }
+
+    .header-icon {
+        width: 32px;
+        height: 32px;
+        border-radius: 9px;
+    }
+
+    .header-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .objective-type {
+        gap: 0.5rem;
+        width: 100%;
+    }
+
+    .radio-btn {
+        flex: 1;
+        justify-content: center;
+        padding: 0.45rem 0.65rem;
+        font-size: 0.8rem;
+    }
+
+    .objective-row {
+        padding: 0.9rem;
+        gap: 0.4rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .var-label {
+        font-size: 0.92rem;
+        margin-right: 0.3rem;
+    }
+
+    .term-group {
+        gap: 0.25rem;
+    }
+
+    .term-sign {
+        font-size: 0.85rem;
+    }
+
+    .coef-input {
+        width: 60px;
+        padding: 0.5rem 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    .var-name {
+        font-size: 0.9rem;
+    }
+
+    .var-controls {
+        gap: 0.55rem;
+        width: 100%;
+    }
+
+    .var-controls .btn-secondary {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .constraints-container {
+        gap: 0.7rem;
+    }
+
+    .constraint-row {
+        padding: 0.75rem 0.65rem;
+        gap: 0.35rem;
+        border-radius: 10px;
+    }
+
+    .constraint-index {
+        width: 26px;
+        height: 26px;
+        font-size: 0.72rem;
+        border-radius: 6px;
+    }
+
+    .ineq-select {
+        padding: 0.5rem 0.35rem;
+        font-size: 0.82rem;
+        min-width: 48px;
+    }
+
+    .rhs-input {
+        width: 68px !important;
+    }
+
+    .solve-actions {
+        gap: 0.65rem;
+    }
+
+    .solve-actions .btn-primary,
+    .solve-actions .btn-secondary {
+        flex: 1;
+        min-width: 150px;
+        justify-content: center;
+    }
+
+    .btn-primary {
+        padding: 0.75rem 1.25rem;
+        font-size: 0.92rem;
+        border-radius: 11px;
+    }
+
+    .btn-secondary {
+        padding: 0.55rem 0.85rem;
+        font-size: 0.82rem;
+    }
+
+    .results-header {
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+    }
+
+    .result-card {
+        min-width: 160px;
+        padding: 1rem;
+        border-radius: 12px;
+    }
+
+    .result-value {
+        font-size: 1.3rem;
+    }
+
+    .variables-list {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: 0.65rem;
+    }
+
+    .variable-chip {
+        padding: 0.6rem 0.8rem;
+    }
+
+    .viz-container {
+        min-height: 320px;
+        padding: 0.65rem;
+    }
+
+    .step-card {
+        padding: 0.85rem;
+        border-radius: 10px;
+    }
+
+    .step-title {
+        font-size: 0.88rem;
+        gap: 0.4rem;
+    }
+
+    .step-title .step-num {
+        width: 24px;
+        height: 24px;
+        font-size: 0.72rem;
+    }
+
+    .step-grid {
+        grid-template-columns: 1fr !important;
+        gap: 0.85rem;
+    }
+
+    .simplex-table-wrapper,
+    .step-col-table,
+    .simplex-steps {
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .simplex-table {
+        font-size: 0.78rem;
+    }
+
+    .simplex-table th,
+    .simplex-table td {
+        padding: 0.5rem 0.55rem;
+    }
+
+    .simplex-table.teacher-style {
+        font-size: 0.82rem;
+    }
+
+    .simplex-table.teacher-style th,
+    .simplex-table.teacher-style td {
+        padding: 0.55rem 0.6rem;
+        min-width: 46px;
+    }
+
+    .simplex-table.teacher-style .col-rowlabel {
+        min-width: 58px;
+        padding: 0.55rem 0.35rem;
+    }
+
+    .simplex-table.teacher-style .col-empty {
+        min-width: 46px;
+    }
+
+    .step-info {
+        font-size: 0.78rem;
+        padding: 0.55rem 0.7rem;
+    }
+
+    .proc-block {
+        padding: 0.75rem 0.8rem;
+        border-radius: 10px;
+    }
+
+    .proc-row-title {
+        font-size: 0.85rem;
+    }
+
+    .proc-formula {
+        font-size: 0.78rem;
+        padding: 0.45rem 0.55rem;
+    }
+
+    .proc-cell {
+        font-size: 0.75rem;
+        padding: 0.4rem 0.5rem;
+    }
+
+    .scroll-section {
+        max-height: 520px;
+    }
+
+    .history-list {
+        max-height: 320px;
+    }
+
+    .history-item {
+        padding: 0.7rem 0.8rem;
+        gap: 0.55rem;
+        grid-template-columns: 1fr;
+    }
+
+    .history-actions {
+        justify-content: flex-end;
+    }
+
+    .section-divider {
+        margin: 1rem 0;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE — MÓVIL PEQUEÑO (≤ 480px)
+   ========================================================= */
+@media (max-width: 480px) {
+    .app-container {
+        padding: 1rem 0.75rem;
+    }
+
+    .logo h1 {
+        font-size: 1.22rem;
+    }
+
+    .subtitle {
+        font-size: 0.72rem;
+    }
+
+    .toggle-btn {
+        font-size: 0.76rem;
+        padding: 0.55rem 0.5rem;
+    }
+
+    .glass-panel {
+        padding: 0.85rem;
+        border-radius: 14px;
+    }
+
+    .panel-header {
+        margin-bottom: 0.85rem;
+    }
+
+    .panel-header h2 {
+        font-size: 0.9rem;
+    }
+
+    .objective-row {
+        padding: 0.75rem;
+        border-radius: 12px;
+    }
+
+    .var-label {
+        font-size: 0.85rem;
+    }
+
+    .coef-input {
+        width: 54px;
+        padding: 0.45rem 0.4rem;
+        font-size: 0.8rem;
+        border-radius: 7px;
+    }
+
+    .constraint-row {
+        padding: 0.7rem 0.55rem;
+        gap: 0.3rem;
+    }
+
+    .constraint-index {
+        width: 24px;
+        height: 24px;
+        font-size: 0.7rem;
+    }
+
+    .ineq-select {
+        padding: 0.45rem 0.3rem;
+        font-size: 0.78rem;
+        min-width: 44px;
+    }
+
+    .rhs-input {
+        width: 60px !important;
+    }
+
+    .btn-primary {
+        width: 100%;
+        padding: 0.85rem 1rem;
+    }
+
+    .solve-actions .btn-secondary {
+        flex: 1 1 calc(50% - 0.35rem);
+    }
+
+    .result-value {
+        font-size: 1.15rem;
+    }
+
+    .result-card {
+        min-width: 140px;
+        padding: 0.85rem;
+    }
+
+    .variables-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .viz-container {
+        min-height: 280px;
+        padding: 0.5rem;
+    }
+
+    .simplex-table {
+        font-size: 0.72rem;
+    }
+
+    .simplex-table th,
+    .simplex-table td {
+        padding: 0.45rem 0.45rem;
+    }
+
+    .simplex-table.teacher-style {
+        font-size: 0.76rem;
+    }
+
+    .simplex-table.teacher-style th,
+    .simplex-table.teacher-style td {
+        padding: 0.48rem 0.5rem;
+        min-width: 40px;
+    }
+
+    .simplex-table.teacher-style .col-rowlabel {
+        min-width: 52px;
+        padding: 0.48rem 0.25rem;
+    }
+
+    .proc-cell {
+        font-size: 0.7rem;
+    }
+
+    .scroll-section {
+        max-height: 460px;
+    }
+
+    .history-preview {
+        font-size: 0.74rem;
+        white-space: normal;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE — AJUSTES DE TOUCH (puntero grueso)
+   ========================================================= */
+@media (hover: none) and (pointer: coarse) {
+    .btn-primary,
+    .btn-secondary,
+    .toggle-btn,
+    .radio-btn,
+    .history-item,
+    .btn-sm,
+    .btn-icon {
+        min-height: 44px;
+    }
+
+    .coef-input,
+    .ineq-select,
+    .rhs-input {
+        min-height: 42px;
+    }
+}
+
